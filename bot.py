@@ -1,6 +1,6 @@
 import telebot
 
-TOKEN = "7740016649:AAHLywCvpbVH7otFpsTvQ4UJ2rtLCvugk-8"
+TOKEN = "7740016649:AAGlPBZpAkkGVzUNxiQZyO_vGLmH4R-NI2Q"
 
 bot = telebot.TeleBot(TOKEN)
 
@@ -8,4 +8,4 @@ bot = telebot.TeleBot(TOKEN)
 def start(message):
     bot.send_message(message.chat.id, "Salom! Bot ishlayapti")
 
-bot.polling()￼Enter
+bot.polling()
